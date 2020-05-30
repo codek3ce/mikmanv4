@@ -1,0 +1,195 @@
+[12-Feb-2020 01:21:49 UTC] PHP Warning:  Unterminated comment starting line 81 in /home/codekec2/mikman.codekece.id/application/config/config.php on line 81
+[12-Feb-2020 01:35:46 UTC] PHP Fatal error:  Cannot use isset() on the result of a function call (you can use "null !== func()" instead) in /home/codekec2/mikman.codekece.id/application/views/login.php on line 34
+[12-Feb-2020 01:35:52 UTC] PHP Fatal error:  Cannot use isset() on the result of a function call (you can use "null !== func()" instead) in /home/codekec2/mikman.codekece.id/application/views/login.php on line 34
+[12-Feb-2020 02:21:05 UTC] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 07:52:12 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 07:59:53 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:00:48 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:00:51 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:05 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:06 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:07 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:07 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:07 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:07 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:09 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:09 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:09 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:09 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:09 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:10 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:10 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:01:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:02:39 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:03:18 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';' in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 45
+[12-Feb-2020 08:03:22 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 47
+[12-Feb-2020 08:04:18 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 47
+[12-Feb-2020 08:04:34 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 47
+[12-Feb-2020 08:07:13 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 47
+[12-Feb-2020 08:07:34 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 47
+[12-Feb-2020 08:07:52 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 49
+[12-Feb-2020 08:07:56 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 49
+[12-Feb-2020 08:08:10 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 48
+[12-Feb-2020 08:08:50 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 48
+[12-Feb-2020 08:08:58 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 48
+[12-Feb-2020 08:09:01 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 48
+[12-Feb-2020 08:09:07 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 48
+[12-Feb-2020 08:09:16 Asia/Kolkata] PHP Fatal error:  Call to a member function get_user() on null in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 48
+[12-Feb-2020 08:13:24 Asia/Kolkata] PHP Fatal error:  Call to undefined function password() in /home/codekec2/mikman.codekece.id/application/controllers/Login.php on line 46
+[12-Feb-2020 08:59:47 Asia/Kolkata] PHP Fatal error:  Call to undefined method CI_DB_mysqli_result::resul() in /home/codekec2/mikman.codekece.id/application/controllers/Welcome.php on line 20
+[12-Feb-2020 08:59:48 Asia/Kolkata] PHP Fatal error:  Call to undefined method CI_DB_mysqli_result::resul() in /home/codekec2/mikman.codekece.id/application/controllers/Welcome.php on line 20
+[12-Feb-2020 08:59:48 Asia/Kolkata] PHP Fatal error:  Call to undefined method CI_DB_mysqli_result::resul() in /home/codekec2/mikman.codekece.id/application/controllers/Welcome.php on line 20
+[12-Feb-2020 08:59:48 Asia/Kolkata] PHP Fatal error:  Call to undefined method CI_DB_mysqli_result::resul() in /home/codekec2/mikman.codekece.id/application/controllers/Welcome.php on line 20
+[12-Feb-2020 08:59:48 Asia/Kolkata] PHP Fatal error:  Call to undefined method CI_DB_mysqli_result::resul() in /home/codekec2/mikman.codekece.id/application/controllers/Welcome.php on line 20
+[12-Feb-2020 08:59:48 Asia/Kolkata] PHP Fatal error:  Call to undefined method CI_DB_mysqli_result::resul() in /home/codekec2/mikman.codekece.id/application/controllers/Welcome.php on line 20
+[12-Feb-2020 09:01:10 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:22 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:23 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:36 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:36 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:37 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:37 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:37 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:37 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:38 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:38 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:38 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:39 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:39 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:39 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:39 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:39 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:40 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:40 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:40 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:40 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 09:01:41 Asia/Kolkata] PHP Fatal error:  Cannot use object of type stdClass as array in /home/codekec2/mikman.codekece.id/application/views/welcome/welcome.php on line 38
+[12-Feb-2020 10:05:33 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '$datas' (T_VARIABLE) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:07:20 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '$datas' (T_VARIABLE) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:09:57 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:09:57 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:09:57 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:09:58 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:09:58 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:09:58 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:09:58 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:10:11 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 20
+[12-Feb-2020 10:11:33 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:34 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:34 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:35 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:35 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:36 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:36 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:36 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:38 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:47 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:48 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:48 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:48 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:48 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:11:49 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:12:13 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:12:14 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:12:14 Asia/Kolkata] PHP Parse error:  syntax error, unexpected 'if' (T_IF) in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 21
+[12-Feb-2020 10:14:59 Asia/Kolkata] PHP Fatal error:  Call to a member function comm() on null in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 23
+[12-Feb-2020 10:25:15 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '}' in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 5
+[12-Feb-2020 10:31:42 Asia/Kolkata] PHP Fatal error:  Call to undefined method stdClass::__set_state() in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 25
+[12-Feb-2020 10:31:43 Asia/Kolkata] PHP Fatal error:  Call to undefined method stdClass::__set_state() in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 25
+[12-Feb-2020 10:31:43 Asia/Kolkata] PHP Fatal error:  Call to undefined method stdClass::__set_state() in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 25
+[12-Feb-2020 10:32:00 Asia/Kolkata] PHP Fatal error:  Call to undefined method stdClass::__set_state() in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 6
+[12-Feb-2020 10:33:16 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ''[name'' (T_CONSTANT_ENCAPSED_STRING), expecting ',' or ';' in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 4
+[12-Feb-2020 10:33:21 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ''[name'' (T_CONSTANT_ENCAPSED_STRING), expecting ',' or ';' in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 4
+[12-Feb-2020 10:43:02 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:03 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:04 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:04 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:04 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:05 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:26 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:36 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:37 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:43:38 Asia/Kolkata] PHP Fatal error:  Call to a member function read() on boolean in /home/codekec2/mikman.codekece.id/application/controllers/Dashboard.php on line 26
+[12-Feb-2020 10:44:55 Asia/Kolkata] PHP Fatal error:  Call to undefined function array_count() in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 5
+[12-Feb-2020 10:46:37 Asia/Kolkata] PHP Fatal error:  Call to undefined function rupiah() in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 209
+[12-Feb-2020 10:47:29 Asia/Kolkata] PHP Fatal error:  Call to undefined function rupiah() in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 209
+[12-Feb-2020 10:47:39 Asia/Kolkata] PHP Fatal error:  Call to undefined function rupiah() in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 209
+[12-Feb-2020 10:47:45 Asia/Kolkata] PHP Fatal error:  Call to undefined function rupiah() in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 209
+[12-Feb-2020 10:48:21 Asia/Kolkata] PHP Fatal error:  Call to undefined function rupiah() in /home/codekec2/mikman.codekece.id/application/views/dashboard/index.php on line 209
+[12-Feb-2020 10:54:42 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 10:54:43 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 10:54:43 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 10:54:44 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 10:54:44 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 10:54:44 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 10:54:44 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 10:54:44 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ';', expecting ')' in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 10:55:14 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 121
+[12-Feb-2020 10:55:16 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 121
+[12-Feb-2020 10:55:31 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 121
+[12-Feb-2020 10:55:34 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 121
+[12-Feb-2020 10:55:56 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 121
+[12-Feb-2020 10:56:22 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 121
+[12-Feb-2020 10:56:46 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 121
+[12-Feb-2020 10:57:06 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 123
+[12-Feb-2020 10:57:39 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 121
+[12-Feb-2020 10:59:59 Asia/Kolkata] PHP Fatal error:  Cannot use [] for reading in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 97
+[12-Feb-2020 11:10:07 Asia/Kolkata] PHP Fatal error:  Call to undefined function formatBytes() in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 125
+[12-Feb-2020 11:11:18 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '<' in /home/codekec2/mikman.codekece.id/application/helpers/codekece_helper.php on line 20
+[12-Feb-2020 11:13:29 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '}' in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 138
+[12-Feb-2020 11:22:56 Asia/Kolkata] PHP Parse error:  syntax error, unexpected ':', expecting ',' or ';' in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 124
+[12-Feb-2020 11:29:02 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '}' in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 132
+[12-Feb-2020 11:43:36 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:43:37 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:43:49 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:43:50 Asia/Kolkata] PHP Parse error:  syntax error, unexpected end of file in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 37
+[12-Feb-2020 11:43:51 Asia/Kolkata] PHP Parse error:  syntax error, unexpected end of file in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 37
+[12-Feb-2020 11:43:52 Asia/Kolkata] PHP Parse error:  syntax error, unexpected end of file in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 37
+[12-Feb-2020 11:44:05 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:44:07 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:44:07 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:44:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:44:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:44:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:44:08 Asia/Kolkata] PHP Parse error:  syntax error, unexpected '=>' (T_DOUBLE_ARROW) in /home/codekec2/mikman.codekece.id/application/controllers/Hotspot.php on line 28
+[12-Feb-2020 11:47:24 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 3
+[12-Feb-2020 11:47:27 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 3
+[12-Feb-2020 11:47:28 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 3
+[12-Feb-2020 11:47:31 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 3
+[12-Feb-2020 11:48:13 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 25
+[12-Feb-2020 11:48:33 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 25
+[12-Feb-2020 11:48:37 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 25
+[12-Feb-2020 11:48:38 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 25
+[12-Feb-2020 11:49:13 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 25
+[12-Feb-2020 11:49:49 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 25
+[12-Feb-2020 11:50:04 Asia/Kolkata] PHP Fatal error:  Unsupported operand types in /home/codekec2/mikman.codekece.id/application/views/hotspot/user.php on line 25
+[06-Mar-2020 13:54:17 Asia/Kolkata] PHP Fatal error:  Cannot use isset() on the result of an expression (you can use "null !== expression" instead) in /home/codekec2/mikman.codekece.id/application/views/login.php on line 37
